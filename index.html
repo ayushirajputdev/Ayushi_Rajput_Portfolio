@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="https://kit.fontawesome.com/ddbae78bd8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div id="header">
+    <div class="container">
+      <nav>
+        <img src="images/logoam.png" class="logo">
+        <ul id="sidemenu">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <i class="fas fa-times" onclick="closemenu()"></i>
+        </ul>
+        <i class="fas fa-bars" onclick=openmenu()></i>
+      </nav>
+      <div class="header-text">
+        <p> Full Stack Developer</p>
+        <h1>Hi,I'm <span>Ayushi Rajput</span><br> From India</h1>
+      </div>
+    </div>
+  </div>
+  <!-- -------------about---------------- -->
+
+
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="images/user2.png">
+        </div>
+
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1>
+
+          <p>Currently balancing coursework, problem-solving, and building. I spend most of my time working through DSA
+            in Java, experimenting with LLM workflows like LangChain, and turning ideas into working web interfaces.
+            Open to internships, collaborations, and builder communities.</p>
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>
+            <p class="tab-links" onclick="openTab('experience')">Experience</p>
+            <p class="tab-links" onclick="openTab('education')">Education</p>
+            <p class="tab-links" onclick="openTab('certifications')">Certifications</p>
+          </div>
+
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li><span>UI?UX</span><br>Designing Web/App interfaces</li>
+              <li><span>Web Development</span><br>Building responsive websites</li>
+              <li><span>DSA</span><br>Practising Problem Solving</li>
+              <li><span>LangChain</span><br>Building AI applications like custom chatbots,automated agents, and document
+                Q&A system</li>
+              <li><span>Coding Languages</span><br>C<br>Python<br>Java</li>
+            </ul>
+          </div>
+          <div class="tab-contents" id="experience">
+            <ul>
+              <li><span>Hackathons and Collaborative Projects</span><br>ISRO Bharatiya Antariksh Hackathon(BAH)
+                2026<br>SEVA 2026 Youth Innovation Challenge(DTU)<br>
+                VIHAAN X & Decode SIH 2026<br>AI & Full Stack Projects</li>
+              <li><span>Competitive Programming and Technical Skills</span><br>Coding on
+                Leetcode<br>Codechef<br>Codevita<br>TCS</li>
+              <li><span>Scholarships</span><br>TATA AIG Awanti Fellow Scholarship<br>Uptac Scholarship<br>Relaince
+                Scholarship</li>
+              <li><span>Internship </span><br>Thiranex Internship</li>
+            </ul>
+          </div>
+          <div class="tab-contents" id="education">
+            <ul>
+              <li><span>College</span><br>G.L.Bajaj Institute of Technology and Management</li>
+              <li><span>Schooling</span><br>Jawahar Navodaya Vidyalaya Saindwar(9th-12th)<br>Satyawati Memorial Academy
+              </li>
+              <li><span>Super 30</span><br>JEE coaching from SUPER-80 Varanasi</li>
+              <li><span>GenAI Bootcamp</span><br>Outskill Gen AI Bootcamp</li>
+            </ul>
+          </div>
+          <div class="tab-contents" id="certifications">
+            <ul>
+              <li><span>Outskill</span><br>AI for Business Leaders Bootcamp Certificate</li>
+              <li><span>Hackathon's Certificates</span><br>VihaanX</li>
+              <li><span>Coursera & CISCO</span><br>Introduction to Large Language Models<br>Introduction to
+                GenAI<br>Analyze the customer review<br>Introduction to Cybersecurity<br>Build your Resume with AI
+                <br>Introduction to Modern AI<br>
+              </li>
+              <li><span>Red Hat Club</span><br>Cybersecurity and Bug Bounty</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- --------------------services----------------  -->
+  <div id="services">
+    <div class="container">
+      <h1 class="sub-title">My Services</h1>
+      <div class="services-list">
+        <div>
+          <i class="fa-solid fa-code"></i>
+          <h2>Web Design</h2>
+          <p>HTML, CSS, JavaScript</p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+          <i class="fa-solid fa-crop"></i>
+          <h2>UI/UX Design</h2>
+          <p>Organizing pages, menus and content</p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+          <i class="fa-solid fa-robot"></i> <!-- or fa-brands fa-app-store -->
+          <h2>Building AI Agents</h2>
+          <p>Using LangChain</p>
+          <a href="#">Learn more</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- --------------------portfolio----------------  -->
+  <div id="portfolio">
+    <div class="container">
+      <h1 class="sub-title"> Also Find Me Here :)</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="images/work-1.png">
+          <div class="layer">
+            <h3>Git-Hub </h3>
+
+            <p style="text-align: center;">https://github.com/ayushirajputdev</p>
+            <a href="#"><i class="fa-solid fa-link"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="images/work-2.png">
+          <div class="layer">
+            <h3>Linkdin</h3>
+
+            <p style="text-align: center;">https://www.linkedin.com/in/ayushi-rajput-354aa2380/</p>
+            <a href="#"><i class="fa-solid fa-link"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="images/work-3.png">
+          <div class="layer">
+            <h3>Leetcode</h3>
+            <p style="text-align: center;">https://leetcode.com/u/Ayushi_Rajput2765/</p>
+            <a href="#"><i class="fa-solid fa-link"></i></a>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn">See More</a>
+    </div>
+  </div>
+
+  <!-- -------contact-------- -->
+  <div id="contact" class="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact Me</h1>
+          <p><i class="fa-solid fa-paper-plane"></i>silverbell245@gmail.com</p>
+          
+          <div class="social-icons">
+            <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://twitter.com/"><i class="fa-brands fa-twitter-square"></i></a>
+            <a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com/"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+          <br>
+          <a href="images/Ayushi_Rajput_CV.pdf" download class="btn btn2">Download CV</a>
+        </div>
+        <div class="contact-right">
+          <form name="submit-to-google-sheet">
+            <input type="text" name="Name" placeholder="Your Name" required>
+            <input type="email" name="Email" placeholder="Your Email" required>
+            <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+          <span id="msg"></span>
+        </div>
+      </div>
+      <div class="copyright">
+        <p> Copyright ©️ Ayushi. Made with <i class="fa-solid fa-heart"></i> by Easy Tutorials </p>
+      </div>
+    </div>
+
+
+
+    <script>
+
+
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+      function openTab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+      function closemenu() {
+        sidemeu.style.right = "-200px";
+      }
+    </script>
+
+
+    <script>
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbwEm1B1iI2fnKgxr9vba-ykMCTvSjwDudEp05EJ7mMS0PvTqHBh0_cLHkuMWS6YIptcoQ/exec'
+      const form = document.forms['submit-to-google-sheet']
+      const msg = document.getElementById("msg")
+
+
+      form.addEventListener('submit', e => {
+        e.preventDefault()
+        fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+          .then(response => {
+            msg.innerHTML = "Message Sent successfully"
+            setTimeout(function () {
+              msg.innerHTML = ""
+            }, 5000)
+            form.reset()
+          })
+          .catch(error => console.error('Error!', error.message))
+      })
+    </script>
+
+
+</body>
+
+</html>
